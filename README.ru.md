@@ -1,17 +1,23 @@
-# Tinariox
+﻿# Tinariox
 
 **Local-first AI-компаньон для Android.** Разговаривает голосом, помнит вас, помогает с задачами — на LLM, **которую выбрали вы**: локально (Ollama, LM Studio) или через облачный OpenAI-совместимый endpoint. Без аккаунта Tinariox.
 
-> **Ранняя бета.** Возможны ошибки. Часть экспериментальных возможностей ещё в разработке и **не входит** в эту сборку. Что работает сейчас — в таблице ниже.
+> **Ранняя бета.** Возможны ошибки. Часть экспериментальных возможностей ещё в разработке и **не входит** в эту сборку.
 
 [English](README.md)
 
-**🆕 Новое: [v20.0.7](../../releases/tag/v20.0.7)** — калибровка распознавания (тест STT + VAD), авто-язык озвучки, фиксы громкости/медиа/скиллов. Подробнее — [CHANGELOG](CHANGELOG.md).
+**🆕 Новое: [v20.1.0 · Nocturne](../../releases/tag/v20.1.0)** — полный редизайн интерфейса: токены, навигация, герой-сущность в чате, Variation Lab, режимы графа знаний. Подробнее — [CHANGELOG](CHANGELOG.md).
 
 <p align="center">
-  <img src="docs/screenshots/main-chat.jpg" width="220" alt="Главный чат">
-  <img src="docs/screenshots/companion-setup.jpg" width="220" alt="Выбор компаньона">
-  <img src="docs/screenshots/chat-actions.jpg" width="220" alt="Быстрые действия">
+  <img src="docs/screenshots/entity-fullscreen-ru.jpg" width="220" alt="Сущность на весь экран">
+  <img src="docs/screenshots/lab-companion.jpg" width="220" alt="Variation Lab">
+  <img src="docs/screenshots/nav-drawer.jpg" width="220" alt="Меню">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/lab-entity.jpg" width="220" alt="Редактор сущности">
+  <img src="docs/screenshots/knowledge-graph.jpg" width="220" alt="Граф знаний">
+  <img src="docs/screenshots/tasks.jpg" width="220" alt="Задачи">
 </p>
 
 ## Что работает в этой бете
@@ -26,7 +32,13 @@
 | **Документы** | PDF и вопросы по вашим файлам |
 | **Ваш endpoint** | Локальный сервер или облачный OpenAI-совместимый API — на выбор; с локальной моделью разговоры остаются в вашей сети |
 
-Ещё экраны: [навигация](docs/screenshots/navigation.jpg), [задачи](docs/screenshots/tasks.jpg), [настройки](docs/screenshots/settings.jpg).
+## Nocturne (v20.1.0)
+
+- Тёмный «приборный» интерфейс: единые токены цвета, шрифтов и движения
+- Новая нижняя навигация и сгруппированное меню
+- Постоянный герой-сущность в чате (тап → полный экран), настроение, концепт-чипы
+- Variation Lab: пресеты, акценты, поверхности, редактор сущности, секция «Интерфейс»
+- Граф знаний: режимы **созвездие** и **нейросеть**
 
 ## Установка
 
@@ -36,18 +48,18 @@
 
 **Требования:** Android 8.0+ (API 26), **arm64**.
 
-**APK:** `Tinariox-20.0.7.apk` (~214 MB — со встроенными моделями речи).
+**APK:** `Tinariox-20.1.0.apk` (~216 MB — со встроенными моделями речи).
 
-**SHA-256 (v20.0.7):**
+**SHA-256 (v20.1.0):**
 
 ```
-f30962c0412c3390670caf8a7b5cba2cda621a1d7106141ae75f8b650e13a52f
+c1d2741e55384b55fdf7c8800ddfb7e8a41e811b22e7b60947c4e5e0b34bf1ad
 ```
 
 Проверка после скачивания:
 
 ```powershell
-Get-FileHash .\Tinariox-20.0.7.apk -Algorithm SHA256
+Get-FileHash .\Tinariox-20.1.0.apk -Algorithm SHA256
 ```
 
 ## Подключение к LLM-серверу

@@ -1,4 +1,37 @@
-# Tinariox changelog
+﻿# Tinariox changelog
+
+## v20.1.0 (beta) — 2026-12-03
+
+Download: [release v20.1.0](../releases/tag/v20.1.0)
+
+### Highlights
+
+- **Nocturne redesign** — full visual pass: unified color/type/motion tokens, new bottom navigation and drawer, solid surfaces, serif/mono chrome
+- **Chat** — persistent hero entity (tap → fullscreen), mood line under header, concept chips above input, cleaner message bubbles
+- **Variation Lab** — presets, accents, surfaces, entity editor (form/colors/sliders), Interface section (stars, background, density)
+- **Entity** — faux-3D rendering, touch feedback, smooth state loops
+- **Knowledge graph** — constellation and neural visual modes, Nocturne chrome, stable scene under gestures
+- **Tasks / Reminders** — separate surfaces in the drawer; plain-language capture; snooze; expandable cards for long titles
+- versionCode 30
+
+SHA-256: `c1d2741e55384b55fdf7c8800ddfb7e8a41e811b22e7b60947c4e5e0b34bf1ad`
+
+## v20.0.9 (beta) — 2026-10-22
+
+Download: [release v20.0.9](../releases/tag/v20.0.9)
+
+### Highlights
+
+- **Updater** — reliable in-app install via PackageInstaller (MIUI-safe), real error text, optional SHA-256 verify, truncated APK rejected
+- versionCode 29
+
+## v20.0.8 (beta) — 2026-10-22
+
+Download: [release v20.0.8](../releases/tag/v20.0.8)
+
+### Highlights
+
+- Updater install path fixes; versionCode 28
 
 ## v20.0.7 (beta) — 2026-10-21
 
