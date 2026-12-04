@@ -6,7 +6,7 @@
 
 [Русская версия](README.ru.md)
 
-**🆕 Latest: [v20.1.0 · Nocturne](../../releases/tag/v20.1.0)** — full visual redesign: tokens, navigation, chat hero entity, Variation Lab, knowledge graph modes. See [CHANGELOG](CHANGELOG.md).
+**🆕 Latest: [v20.1.1 · TTS bugfix](../../releases/tag/v20.1.1)** — natural pauses between paragraphs/headings/lists, correct number ranges, streaming speech starts mid-reply, expanded stress dictionary. See [CHANGELOG](CHANGELOG.md).
 
 <p align="center">
   <img src="docs/screenshots/entity-fullscreen.jpg" width="220" alt="Entity fullscreen">
@@ -48,18 +48,18 @@
 
 **Requirements:** Android 8.0+ (API 26), **arm64**.
 
-**APK:** `Tinariox-20.1.0.apk` (~216 MB — includes bundled on-device speech models).
+**APK:** `Tinariox-20.1.1.apk` (~216 MB — includes bundled on-device speech models).
 
-**SHA-256 (v20.1.0):**
+**SHA-256 (v20.1.1):**
 
 ```
-c1d2741e55384b55fdf7c8800ddfb7e8a41e811b22e7b60947c4e5e0b34bf1ad
+9a1545ab71692b6c52f75bb5c440ab089237332623a3b1b662d23f485e6710a6
 ```
 
 Verify after download (example):
 
 ```powershell
-Get-FileHash .\Tinariox-20.1.0.apk -Algorithm SHA256
+Get-FileHash .\Tinariox-20.1.1.apk -Algorithm SHA256
 ```
 
 ## Connect your LLM server

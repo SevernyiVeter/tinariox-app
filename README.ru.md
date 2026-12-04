@@ -6,7 +6,7 @@
 
 [English](README.md)
 
-**🆕 Новое: [v20.1.0 · Nocturne](../../releases/tag/v20.1.0)** — полный редизайн интерфейса: токены, навигация, герой-сущность в чате, Variation Lab, режимы графа знаний. Подробнее — [CHANGELOG](CHANGELOG.md).
+**🆕 Новое: [v20.1.1 · TTS bugfix](../../releases/tag/v20.1.1)** — естественные паузы между абзацами/заголовками/списками, корректные диапазоны («2-3 часа»), озвучка стартует ещё при генерации, расширен словарь ударений. Подробнее — [CHANGELOG](CHANGELOG.md).
 
 <p align="center">
   <img src="docs/screenshots/entity-fullscreen-ru.jpg" width="220" alt="Сущность на весь экран">
@@ -48,18 +48,18 @@
 
 **Требования:** Android 8.0+ (API 26), **arm64**.
 
-**APK:** `Tinariox-20.1.0.apk` (~216 MB — со встроенными моделями речи).
+**APK:** `Tinariox-20.1.1.apk` (~216 MB — со встроенными моделями речи).
 
-**SHA-256 (v20.1.0):**
+**SHA-256 (v20.1.1):**
 
 ```
-c1d2741e55384b55fdf7c8800ddfb7e8a41e811b22e7b60947c4e5e0b34bf1ad
+9a1545ab71692b6c52f75bb5c440ab089237332623a3b1b662d23f485e6710a6
 ```
 
 Проверка после скачивания:
 
 ```powershell
-Get-FileHash .\Tinariox-20.1.0.apk -Algorithm SHA256
+Get-FileHash .\Tinariox-20.1.1.apk -Algorithm SHA256
 ```
 
 ## Подключение к LLM-серверу

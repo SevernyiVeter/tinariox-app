@@ -1,5 +1,20 @@
 ﻿# Tinariox changelog
 
+## v20.1.1 (beta) — 2026-12-04
+
+Download: [release v20.1.1](../releases/tag/v20.1.1)
+
+### Highlights
+
+- **TTS bugfix: pauses** — longer pauses after paragraphs, headings, and list items; natural spacing between sentences
+- **TTS bugfix: ranges** — «2-3 часа», «30-40 минут», «1-2 шт.» no longer spoken as «минус»
+- **TTS bugfix: streaming** — spoken replies start while the answer is still generating (no wait for full text)
+- **TTS bugfix: stress** — expanded Russian stress dictionary; corrected common mispronunciations
+- **TTS: abbreviations & units** — «т.е.», «и т.д.», «шт.», temperature (°C/°F), dates/times expanded to words
+- versionCode 31
+
+SHA-256: `9a1545ab71692b6c52f75bb5c440ab089237332623a3b1b662d23f485e6710a6`
+
 ## v20.1.0 (beta) — 2026-12-03
 
 Download: [release v20.1.0](../releases/tag/v20.1.0)
